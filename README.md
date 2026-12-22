@@ -1,26 +1,26 @@
 # 📚 exDownImage
 
-![Version](https://img.shields.io/badge/Version-v2.0.1-6366f1?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v2.1.0-6366f1?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Chrome%20%7C%20Edge%20%7C%20Brave%20%7C%20Android-10b981?style=for-the-badge)
 
-Tiện ích mở rộng giúp **tải ảnh truyện tranh sắc nét theo đúng thứ tự trang** từ hơn **105+ trang đọc manga Nhật & quốc tế**, tự ghép trang đôi và hỗ trợ **dịch bóng thoại bằng AI** ngay trên trình duyệt.
+Tiện ích mở rộng giúp **tải ảnh truyện tranh sắc nét theo đúng thứ tự trang** từ hơn **105+ trang đọc manga Nhật & quốc tế**, tự ghép trang đôi và làm nét ảnh ngay trên trình duyệt.
 
 ---
 
 ## ⚡ Cài Đặt Nhanh
 
-Tải bản mới nhất **[exDownImage-v2.0.1.zip](https://github.com/tuyenlv3072/exDownImage/releases/latest)** rồi làm theo 3 bước:
+Tải bản mới nhất **[exDownImage-v2.1.0.zip](https://github.com/tuyenlv3072/exDownImage/releases/latest)** rồi làm theo 3 bước:
 
 - **Máy tính (Chrome / Edge / Brave):**
-  1. Giải nén file `exDownImage-v2.0.1.zip` vào một thư mục cố định.
+  1. Giải nén file `exDownImage-v2.1.0.zip` vào một thư mục cố định.
   2. Mở `chrome://extensions` (hoặc `edge://extensions`) → bật **Developer mode**.
   3. Bấm **Load unpacked** → chọn thư mục vừa giải nén.
 
 - **Điện thoại Android (Lemur / Mises / Kiwi / Edge Canary):**
   1. Mở mục **Extensions** → bật **Developer mode**.
-  2. Chọn **Load from .zip / .crx** → chọn thẳng file `exDownImage-v2.0.1.zip` (không cần giải nén).
+  2. Chọn **Load from .zip / .crx** → chọn thẳng file `exDownImage-v2.1.0.zip` (không cần giải nén).
 
-> **Dùng dịch truyện AI:** Mở menu **`⋯` → `🌐 Dịch truyện AI`**, dán API key của **Gemini** (miễn phí tại [Google AI Studio](https://aistudio.google.com/apikey)), **OpenAI** hoặc **Claude**. Sau khi quét chap xong, bấm vào ảnh để dịch từng trang hoặc bấm **`🌐 Dịch chap`**, tích **`Xuất ảnh dịch`** để tải về.
+> Khi có phiên bản mới trên GitHub, extension sẽ tự hiện một thanh thông báo nhỏ kèm nút **Tải về**.
 
 ---
 
